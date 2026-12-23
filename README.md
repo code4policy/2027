@@ -3,7 +3,7 @@
 Welcome to DPI-691M - Code4Policy: Design & Build Digital Public Services with AI!
 
 * Instructors: [Dhrumil Mehta](https://www.hks.harvard.edu/faculty/dhrumil-mehta) & [Aarushi Sahejpal](https://www.aarushisahejpal.com/)
-* Course Assistants: Asa Royal
+* Course Assistants: Ivan and Charles
 * Location: **Rubenstein 304 (HKS)**
 * Faculty Assistant: Melissa Kappotis
 
@@ -13,14 +13,6 @@ Logistics
 * Timings
 	* Section A: 10am - 2pm Eastern
 	* Section B: 4pm - 8pm Eastern 
-	* Office Hours:
-        * Asa:
-        	* Slack: Any time
-         	* In-person:
-          		* 20:00 - 21:00 every weekday.
-            	* 14:30 - 16:00 every weekday except 1/14-1/16
-             	* Probably most mornings from 9-10!
-              	* Weekends tbd!
 
 * Slack: [https://code4policy.slack.com](https://code4policy.slack.com)
 * Reflection Forms: 
