@@ -9,7 +9,7 @@ Welcome to Code4Policy: Design & Build Digital Public Services with AI! We're ex
 	
 If you have any questions or concerns, feel free to message the `#help` channel in the class Slack! 
 
-## Pre-Course Assignment: Vibe Code Something
+## Assignment: Vibe Code Something
 
 Before the class begins, we'd like for you to take a crack at AI-powered software development and see how far you can get on your own. For this assignment, we ask that you build a piece of software (it can be anything: a website, an app, etc) using AI. Here we will be intentionally vague about how to do it and which tools to use. You can use any tool of your choice and build anything of your choice. 
 
