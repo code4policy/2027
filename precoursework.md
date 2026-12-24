@@ -1,6 +1,6 @@
 ## Pre-Course Work
 
-Welcome to Code4Policy: Design & Build Digital Public Services with AI! We're excited that you've chosen to spend your J-term rolling up your sleeves and writing some code! Please make sure to do the following before the first day of class:
+Welcome to "Code4Policy: Design & Build Digital Public Services with AI"! We're excited that you've chosen to spend your J-term rolling up your sleeves and writing some code! Please make sure to do the following before the first day of class:
 
 1. Fill out the [pre-course survey](https://docs.google.com/forms/d/e/1FAIpQLSflvzJHaKN08qEyV9zrZs2irThdUV0bQ_RQ4otmZghCQzUbmw/viewform). 
 2. Join the class [Slack](https://join.slack.com/t/code4policy/signup) chat.
