@@ -13,7 +13,7 @@ assignees: ''
 _If you can, push your code in its current state to whichever branch you are working on, and share the name of that branch here._
 
 **Describe what you're stuck on**
-_A quick description is fine if you plan to see me on ohyay anyway. Add a longer description if you'd like me to attempt to resolve this issue prior to our meeting._
+_A quick description is fine if you plan to see us in office hours anyway. Add a longer description if you'd like us to attempt to resolve this issue prior to our meeting._
 
 **Additional context**
 _Add any other context about the problem here._

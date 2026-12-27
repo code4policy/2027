@@ -3,7 +3,7 @@
 Welcome to "Code4Policy: Design & Build Digital Public Services with AI"! We're excited that you've chosen to spend your J-term rolling up your sleeves and writing some code! Please make sure to do the following before the first day of class:
 
 1. Fill out the [pre-course survey](https://docs.google.com/forms/d/e/1FAIpQLSflvzJHaKN08qEyV9zrZs2irThdUV0bQ_RQ4otmZghCQzUbmw/viewform). 
-2. Join the class [Slack](https://join.slack.com/t/code4policy/signup) chat.
+2. Join the class [Slack](https://join.slack.com/t/code4policy/shared_invite/zt-4ly47b2mp-ooU0UsSRyKY2weu6b8HQ9g) chat.
 
 **Also, please back up your computer before you begin class! It's generally a good practice, and we'll be installing lots of new tools on your computer.**
 	
@@ -17,7 +17,7 @@ It does not have to be related to what you plan to work on in the class (in fact
 
 When you're done, write a short paragraph about what you built. If there is a public link, feel free to share it with us (not required) by filling out the google form below. 
 
-https://docs.google.com/forms/d/e/1FAIpQLSeyrqmJuXVw0Ak41GqK9sdXqFKv38bWCO9xQ1wMMfwW45Mf4Q/viewform?usp=publish-editor
+https://docs.google.com/forms/d/e/1FAIpQLSeyrqmJuXVw0Ak41GqK9sdXqFKv38bWCO9xQ1wMMfwW45Mf4Q/viewform
 
 We may share your answer with the class.
 
@@ -28,4 +28,4 @@ We may share your answer with the class.
 * [Elements of Scrum](https://www.amazon.com/gp/product/B004O0U74Q/ref=oh_aui_d_detailpage_o00_?ie=UTF8&psc=1) by Chris Sims and Hillary Louise Johnson
 * [SCRUM: A Breathtaking Brief and Agile Introduction](https://www.amazon.com/Scrum-Breathtakingly-Brief-Agile-Introduction/dp/193796504X) by Chris Sims and Hillary Louise Johnson
 
-(I like to have these books handy as refernces, but if you want to save a few bucks, the Kindle editions are cheaper and can be read electronically on your browser through the [kindle cloud reader](https://read.amazon.com/) even if you don't own a kindle.)
+(I like to have these books handy as references, but if you want to save a few bucks, the Kindle editions are cheaper and can be read electronically on your browser through the [kindle cloud reader](https://read.amazon.com/) even if you don't own a kindle.)

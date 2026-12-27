@@ -9,7 +9,7 @@ Welcome to DPI-691M - Code4Policy: Design & Build Digital Public Services with A
 
 Logistics
 
-* Description: [https://www.hks.harvard.edu/courses/programming-and-data-policymakers](https://www.hks.harvard.edu/courses/programming-and-data-policymakers)
+* Description: [https://www.hks.harvard.edu/courses/code4policy-design-build-digital-public-services-ai](https://www.hks.harvard.edu/courses/code4policy-design-build-digital-public-services-ai)
 * Timings
 	* Section A: 10am - 2pm Eastern
 	* Section B: 4pm - 8pm Eastern 
