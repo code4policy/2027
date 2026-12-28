@@ -15,11 +15,11 @@ Before the class begins, we'd like for you to take a crack at AI-powered softwar
 
 It does not have to be related to what you plan to work on in the class (in fact, it is probably better if you make something unrelated and fun!). You can make a virtual holiday card, a workflow for yourself, a website, an app, a widget, whatever you're interested in. Just remember not to make any personal information public. 
 
-When you're done, write a short paragraph about what you built. If there is a public link, feel free to share it with us (not required) by filling out the google form below. 
+When you're done, write a short paragraph about what you built. If there is a public link, feel free to share it with us by filling out the google form below. If there is not a public link, you can just write a bit about what you made.
 
 https://docs.google.com/forms/d/e/1FAIpQLSeyrqmJuXVw0Ak41GqK9sdXqFKv38bWCO9xQ1wMMfwW45Mf4Q/viewform
 
-We may share your answer with the class.
+We may share your answer with your classmates.
 
 ## Additional Course Materials
 
